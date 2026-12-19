@@ -45,10 +45,7 @@ An agentic development workspace for Power Platform, with a 13-agent primary org
 
 *Both are public pre-releases under active development.*
 
-### Additional public repositories
-
-**[WOD Crew — Workout App](https://github.com/SteCiu01/WOD-Crew)**  
-A personal AI-assisted workout app for training with friends across countries, with shared WODs, timers, progress tracking, and a [Community Playground demo](https://wod-crew-community.stefano-ciurlia01.chatgpt.site).
+### Fabric & Power BI repositories
 
 **[DAX & Data Modelling](https://github.com/SteCiu01/DAX-and-Data-Modelling)**  
 Reusable DAX patterns and semantic modelling techniques, including filter context, time intelligence, virtual tables and interactive controls.
@@ -61,6 +58,11 @@ Custom KPI cards and waterfall visuals built with DAX, HTML and CSS for Power BI
 
 **[Power BI Reports](https://github.com/SteCiu01/Power-BI-Reports)**  
 Selected analytical case studies, competition entries and personal Power BI projects.
+
+### Personal projects
+
+**[WOD Crew — Workout App](https://github.com/SteCiu01/WOD-Crew)**  
+A personal AI-assisted workout app for training with friends across countries, with shared WODs, timers, progress tracking, and a [Community Playground demo](https://wod-crew-community.stefano-ciurlia01.chatgpt.site).
 
 ---
 

@@ -36,7 +36,7 @@ A practical handbook for designing AI agent teams, assigning work and verifying 
 ### Agentic development workspaces
 
 **Fabric Agentic Workspace — One-Click Setup**  
-A reusable GitHub Copilot development workspace for Microsoft Fabric and Power BI. A structured 47-agent organisation, curated skills, MCP/CLI integrations and governed development guidance.  
+A reusable GitHub Copilot development workspace for Microsoft Fabric and Power BI. A structured 54-agent organisation, curated skills, MCP/CLI integrations and governed development guidance.  
 **[Explore Fabric workspace](https://github.com/SteCiu01/Fabric-Agentic-Workspace-One-Click-Setup)**
 
 **Power Platform Workspace — One-Click Setup**  

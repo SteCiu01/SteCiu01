@@ -27,12 +27,21 @@ Multi-agent development workspaces for Fabric and Power Platform, alongside expe
 
 ## Public work
 
+### Build Agentic Organizations
+
+A practical handbook for designing AI agent teams, assigning work and verifying results. The interactive guide includes a case-study simulator and downloadable skills.
+
+**[Open the interactive guide](https://steciu01.github.io/Build-Agentic-Organizations/)** · [View the repository](https://github.com/SteCiu01/Build-Agentic-Organizations)
+
 ### Agentic development workspaces
 
-| Fabric Agentic Workspace — One-Click Setup | Power Platform Workspace — One-Click Setup |
-| :--- | :--- |
-| A reusable GitHub Copilot development workspace for Microsoft Fabric and Power BI. A structured 47-agent organisation, curated skills, MCP/CLI integrations and governed development guidance. | An agentic development workspace for Power Platform, with a 13-agent primary organisation, Microsoft skills, authoring tools and controlled DEV → TEST → PROD delivery. |
-| **[Explore Fabric workspace](https://github.com/SteCiu01/Fabric-Agentic-Workspace-One-Click-Setup)** | **[Explore Power Platform workspace](https://github.com/SteCiu01/Power-Platform-Workspace-One-Click-Setup)** |
+**Fabric Agentic Workspace — One-Click Setup**  
+A reusable GitHub Copilot development workspace for Microsoft Fabric and Power BI. A structured 47-agent organisation, curated skills, MCP/CLI integrations and governed development guidance.  
+**[Explore Fabric workspace](https://github.com/SteCiu01/Fabric-Agentic-Workspace-One-Click-Setup)**
+
+**Power Platform Workspace — One-Click Setup**  
+An agentic development workspace for Power Platform, with a 13-agent primary organisation, Microsoft skills, authoring tools and controlled DEV → TEST → PROD delivery.  
+**[Explore Power Platform workspace](https://github.com/SteCiu01/Power-Platform-Workspace-One-Click-Setup)**
 
 *Both are public pre-releases under active development.*
 

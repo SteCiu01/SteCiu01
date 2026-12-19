@@ -27,42 +27,45 @@ Multi-agent development workspaces for Fabric and Power Platform, alongside expe
 
 ## Public work
 
-### Build Agentic Organizations
+### AI Architecture
 
-A practical handbook for designing AI agent teams, assigning work and verifying results. The interactive guide includes a case-study simulator and downloadable skills.
-
-**[Open the interactive guide](https://steciu01.github.io/Build-Agentic-Organizations/)** · [View the repository](https://github.com/SteCiu01/Build-Agentic-Organizations)
-
-### Agentic development workspaces
+**Build Agentic Organizations**  
+A practical handbook for designing AI agent teams, assigning work and verifying results. The interactive guide includes a case-study simulator and downloadable skills.  
+**[Open the interactive guide](https://steciu01.github.io/Build-Agentic-Organizations/)** · **[Explore repository](https://github.com/SteCiu01/Build-Agentic-Organizations)**
 
 **Fabric Agentic Workspace — One-Click Setup**  
 A reusable GitHub Copilot development workspace for Microsoft Fabric and Power BI. A structured 54-agent organisation, curated skills, MCP/CLI integrations and governed development guidance.  
-**[Explore Fabric workspace](https://github.com/SteCiu01/Fabric-Agentic-Workspace-One-Click-Setup)**
+**[Explore repository](https://github.com/SteCiu01/Fabric-Agentic-Workspace-One-Click-Setup)**
 
 **Power Platform Workspace — One-Click Setup**  
 An agentic development workspace for Power Platform, with a 13-agent primary organisation, Microsoft skills, authoring tools and controlled DEV → TEST → PROD delivery.  
-**[Explore Power Platform workspace](https://github.com/SteCiu01/Power-Platform-Workspace-One-Click-Setup)**
+**[Explore repository](https://github.com/SteCiu01/Power-Platform-Workspace-One-Click-Setup)**
 
-*Both are public pre-releases under active development.*
+*The Fabric and Power Platform workspaces are public pre-releases under active development.*
 
 ### Fabric & Power BI repositories
 
-**[DAX & Data Modelling](https://github.com/SteCiu01/DAX-and-Data-Modelling)**  
-Reusable DAX patterns and semantic modelling techniques, including filter context, time intelligence, virtual tables and interactive controls.
+**DAX & Data Modelling**  
+Reusable DAX patterns and semantic modelling techniques, including filter context, time intelligence, virtual tables and interactive controls.  
+**[Explore repository](https://github.com/SteCiu01/DAX-and-Data-Modelling)**
 
-**[Power BI Visual Templates](https://github.com/SteCiu01/Power-BI-Visual-Templates)**  
-Reusable analytical visuals built from native Power BI components, including IBCS-style variance layouts and Direct Lake variants.
+**Power BI Visual Templates**  
+Reusable analytical visuals built from native Power BI components, including IBCS-style variance layouts and Direct Lake variants.  
+**[Explore repository](https://github.com/SteCiu01/Power-BI-Visual-Templates)**
 
-**[Power BI HTML Templates](https://github.com/SteCiu01/Power-BI-HTML-Templates)**  
-Custom KPI cards and waterfall visuals built with DAX, HTML and CSS for Power BI.
+**Power BI HTML Templates**  
+Custom KPI cards and waterfall visuals built with DAX, HTML and CSS for Power BI.  
+**[Explore repository](https://github.com/SteCiu01/Power-BI-HTML-Templates)**
 
-**[Power BI Reports](https://github.com/SteCiu01/Power-BI-Reports)**  
-Selected analytical case studies, competition entries and personal Power BI projects.
+**Power BI Reports**  
+Selected analytical case studies, competition entries and personal Power BI projects.  
+**[Explore repository](https://github.com/SteCiu01/Power-BI-Reports)**
 
 ### Personal projects
 
-**[WOD Crew — Workout App](https://github.com/SteCiu01/WOD-Crew)**  
-A personal AI-assisted workout app for training with friends across countries, with shared WODs, timers, progress tracking, and a [Community Playground demo](https://wod-crew-community.stefano-ciurlia01.chatgpt.site).
+**WOD Crew — Workout App**  
+A personal AI-assisted workout app for training with friends across countries, with shared WODs, timers, and progress tracking.  
+**[Explore repository](https://github.com/SteCiu01/WOD-Crew)** · [Community Playground demo](https://wod-crew-community.stefano-ciurlia01.chatgpt.site)
 
 ---
 

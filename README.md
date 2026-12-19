@@ -41,7 +41,7 @@ A reusable GitHub Copilot development workspace for Microsoft Fabric and Power B
 An agentic development workspace for Power Platform, with a 13-agent primary organisation, Microsoft skills, authoring tools and controlled DEV → TEST → PROD delivery.  
 **[Explore repository](https://github.com/SteCiu01/Power-Platform-Workspace-One-Click-Setup)**
 
-*AI Architecture repositories are still pre-releases under active development. Any cooperation for ideas and improvements is welcomed*
+*AI Architecture repositories are still pre-releases under active development. Any cooperation for ideas and improvements is welcome*
 
 ### Fabric & Power BI repositories
 

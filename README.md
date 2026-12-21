@@ -43,6 +43,8 @@ An agentic development workspace for Power Platform, with a 13-agent primary org
 
 *AI Architecture repositories are still pre-releases under active development. Any cooperation for ideas and improvements is welcome*
 
+---
+
 ### Fabric & Power BI repositories
 
 **DAX & Data Modelling**  
@@ -60,6 +62,8 @@ Custom KPI cards and waterfall visuals built with DAX, HTML and CSS for Power BI
 **Power BI Reports**  
 Selected analytical case studies, competition entries and personal Power BI projects.  
 **[Explore repository](https://github.com/SteCiu01/Power-BI-Reports)**
+
+---
 
 ### Personal projects
 
